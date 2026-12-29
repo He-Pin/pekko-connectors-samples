@@ -2,8 +2,7 @@
 
 Samples for [Apache Pekko Connectors](https://pekko.apache.org/docs/pekko-connectors/current/).
 
-The samples should run with Java 8 or above. If you are building the docs using [Paradox](https://developer.lightbend.com/docs/paradox/current/index.html)
-then you will need to use Java 11.
+The samples and the [Paradox](https://lightbend.github.io/paradox/) docs build need Java 17 or above.
 
 ## Status
 
